@@ -4,7 +4,7 @@
     "local>BlindfoldedSurgery/renovate-config",
     ":semanticCommits"
   ],
-  "enabled": true,
+  "enabled": false,
   "packageRules": [
     {
       "groupName": "helm",
